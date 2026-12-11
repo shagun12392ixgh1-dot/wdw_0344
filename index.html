@@ -1,26 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Multimedia Player</title>
+    <title>My Website Navigation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .navigation {
+            border: 2px solid gray;
+            padding: 10px;
+            min-height: 130px;
+        }
+
+        .heading {
+            background-color: lightgray;
+            text-align: center;
+            padding: 15px;
+            margin-bottom: 10px;
+        }
+
+        .nav-links {
+            margin-bottom: 10px;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            text-decoration: none;
+            padding: 8px 12px;
+            margin-right: 5px;
+            color: black;
+        }
+
+        .main a {
+            background-color: lightblue;
+        }
+
+        .user a {
+            background-color: lightgreen;
+        }
+
+        .nav-links a:hover {
+            background-color: orange;
+            color: white;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Multimedia Player</h1>
+    <div class="navigation">
 
+        <div class="heading">
+            My Website Navigation
+        </div>
 
-    <!-- Audio Section -->
-    <div>
-        <h2>Audio Section</h2>
-        <audio controls>
-            <source src="audio.mp3" type="audio/mpeg">
-        </audio>
+        <div class="nav-links main">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="nav-links user">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Messages</a>
+            <a href="#">Logout</a>
+        </div>
+
     </div>
 
-    <!-- Video Section -->
-        
-    
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VlOjWk5HUC8?si=mTD-m9DZNtI28pKg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </body>
 </html>
